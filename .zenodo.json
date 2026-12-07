@@ -1,0 +1,42 @@
+{
+  "title": "Indonesia AI Search Visibility Benchmark Dataset (December 2026)",
+  "upload_type": "dataset",
+  "description": "<p>Open-access bilingual (Indonesian &amp; English) benchmark dataset measuring how <strong>ChatGPT Search</strong>, <strong>Google AI Overviews</strong>, and <strong>Google AI Mode</strong> respond to <strong>130 real-world Indonesian &amp; English B2B/SME buyer queries</strong> about AI Search Optimization (AEO / GEO).</p><p>Published by <a href=\"https://terlihat.com\">Terlihat.com</a> (<a href=\"https://terlihat.com/en\">English</a> &middot; <a href=\"https://terlihat.com/en/free-tools\">Free AEO Toolkit</a> &middot; <a href=\"https://terlihat.com/mcp\">Public Read-Only MCP Server</a>). Across 357 completed prompt-and-surface tests (December 5&ndash;6, 2026, signed-out incognito sessions from <code>gl=ID</code>), the dataset documents cross-surface divergence between ChatGPT Search and Google AI Overviews/AI Mode, Indonesian AEO acronym disambiguation, and directory vs. owned-site citation patterns.</p><p><strong>Mirrors:</strong> <a href=\"https://www.kaggle.com/datasets/distra96/indonesia-ai-search-visibility-benchmark-2026\">Kaggle</a> &middot; <a href=\"https://huggingface.co/datasets/distra96/indonesia-ai-search-visibility-benchmark-2026\">Hugging Face Datasets</a></p>",
+  "creators": [
+    {
+      "name": "Ashadi, Yudistira",
+      "affiliation": "Terlihat.com"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "AI Search",
+    "Answer Engine Optimization",
+    "AEO",
+    "Generative Engine Optimization",
+    "GEO",
+    "SEO",
+    "ChatGPT Search",
+    "Google AI Overviews",
+    "Google AI Mode",
+    "Indonesia",
+    "Benchmark Dataset"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://terlihat.com",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.kaggle.com/datasets/distra96/indonesia-ai-search-visibility-benchmark-2026",
+      "relation": "isIdenticalTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://huggingface.co/datasets/distra96/indonesia-ai-search-visibility-benchmark-2026",
+      "relation": "isIdenticalTo",
+      "scheme": "url"
+    }
+  ]
+}
