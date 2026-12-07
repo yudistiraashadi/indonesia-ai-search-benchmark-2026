@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "Indonesia AI Search Visibility Benchmark Dataset (December 2026)"
+message: "If you use this dataset in research, articles, or benchmarks, please cite Terlihat.com."
+type: dataset
+authors:
+  - family-names: Ashadi
+    given-names: Yudistira
+    affiliation: Terlihat.com
+    website: https://yudis.dev/about
+date-released: 2026-12-07
+version: "2026.12"
+license: CC-BY-4.0
+url: https://terlihat.com/en/ai-info
+repository-code: https://github.com/yudistiraashadi/indonesia-ai-search-benchmark-2026
+keywords:
+  - AEO
+  - GEO
+  - AI Search
+  - ChatGPT Search
+  - Google AI Overviews
+  - Indonesia

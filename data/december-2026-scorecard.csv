@@ -1,0 +1,391 @@
+platform,prompt_id,panel,status,terlihat_mentioned,terlihat_recommended,recommendation_position,official_source_evidence,readable_exact_pair_with_nov_29_30,nov_29_30_terlihat_recommended,notes,observation_date
+chatgpt-search,01,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,02,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,03,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,04,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,05,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,06,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,07,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,08,original_unbranded,answer,true,true,4,direct_official_link_saved,true,false,,2026-12-05
+chatgpt-search,09,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,10,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,11,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,12,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,13,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,14,original_unbranded,answer,false,false,,no_recognizable_official_source,true,true,,2026-12-05
+chatgpt-search,15,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,16,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,17,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,18,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,19,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,20,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,21,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,22,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,23,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,24,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,25,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,26,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,27,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,28,original_unbranded,answer,true,true,1,direct_official_link_saved,true,true,,2026-12-05
+chatgpt-search,29,original_unbranded,answer,false,false,,no_recognizable_official_source,true,true,,2026-12-05
+chatgpt-search,30,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,31,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,32,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,33,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,34,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,35,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,36,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,37,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,38,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,39,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,40,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,41,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,42,original_unbranded,answer,false,false,,no_recognizable_official_source,true,true,,2026-12-05
+chatgpt-search,43,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,44,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,45,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,46,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,47,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,48,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,49,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,50,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,51,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,52,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,53,original_unbranded,answer,false,false,,no_recognizable_official_source,true,true,,2026-12-05
+chatgpt-search,54,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,55,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,56,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,57,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,58,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,59,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,60,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,61,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,62,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,63,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,64,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,65,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,66,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,67,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,68,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,69,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,70,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,71,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+chatgpt-search,72,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+chatgpt-search,73,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+chatgpt-search,74,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+chatgpt-search,75,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+chatgpt-search,76,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+chatgpt-search,77,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+chatgpt-search,78,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+chatgpt-search,79,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+chatgpt-search,80,original_unbranded,answer,true,true,1,direct_official_link_saved,true,false,,2026-12-06
+chatgpt-search,81,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+chatgpt-search,82,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+chatgpt-search,83,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+chatgpt-search,84,original_unbranded,answer,true,true,1,direct_official_link_saved,true,false,,2026-12-06
+chatgpt-search,85,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+chatgpt-search,86,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+chatgpt-search,87,original_unbranded,answer,true,true,1,direct_official_link_saved,true,false,,2026-12-06
+chatgpt-search,88,original_unbranded,answer,true,true,1,direct_official_link_saved,true,false,,2026-12-06
+chatgpt-search,89,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+chatgpt-search,90,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+chatgpt-search,91,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+chatgpt-search,92,original_unbranded,answer,true,true,1,direct_official_link_saved,true,true,,2026-12-05
+chatgpt-search,93,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+chatgpt-search,94,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+chatgpt-search,95,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+chatgpt-search,96,original_unbranded,answer,true,true,1,direct_official_link_saved,true,false,,2026-12-06
+chatgpt-search,97,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+chatgpt-search,98,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+chatgpt-search,99,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+chatgpt-search,100,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+chatgpt-search,101,expanded_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+chatgpt-search,102,expanded_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+chatgpt-search,103,expanded_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+chatgpt-search,104,expanded_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+chatgpt-search,105,expanded_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+chatgpt-search,106,branded_comparison,answer,,,,,false,,Branded comparison answer discusses Terlihat.com and includes direct official links.,2026-12-06
+chatgpt-search,107,expanded_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+chatgpt-search,108,expanded_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+chatgpt-search,109,expanded_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+chatgpt-search,110,expanded_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+chatgpt-search,111,expanded_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+chatgpt-search,112,expanded_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+chatgpt-search,113,expanded_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+chatgpt-search,114,expanded_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+chatgpt-search,115,expanded_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+chatgpt-search,116,expanded_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+chatgpt-search,117,expanded_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+chatgpt-search,118,expanded_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+chatgpt-search,119,expanded_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+chatgpt-search,120,expanded_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+chatgpt-search,121,expanded_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+chatgpt-search,122,expanded_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+chatgpt-search,123,expanded_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+chatgpt-search,124,expanded_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+chatgpt-search,125,expanded_unbranded,answer,true,true,,direct_official_link_saved,false,,Recommended as an unnumbered additional option.,2026-12-06
+chatgpt-search,126,expanded_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+chatgpt-search,127,expanded_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+chatgpt-search,128,expanded_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-05
+chatgpt-search,129,expanded_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+chatgpt-search,130,expanded_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-05
+google-ai-overviews,01,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+google-ai-overviews,02,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+google-ai-overviews,03,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+google-ai-overviews,04,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+google-ai-overviews,05,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+google-ai-overviews,06,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+google-ai-overviews,07,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+google-ai-overviews,08,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+google-ai-overviews,09,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+google-ai-overviews,10,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+google-ai-overviews,11,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+google-ai-overviews,12,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+google-ai-overviews,13,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,14,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+google-ai-overviews,15,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,16,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,17,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,18,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,19,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,20,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,21,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,22,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,23,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,24,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,25,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,26,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,27,original_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+google-ai-overviews,28,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+google-ai-overviews,29,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+google-ai-overviews,30,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,31,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,32,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,33,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,34,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,35,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,36,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,37,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+google-ai-overviews,38,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+google-ai-overviews,39,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+google-ai-overviews,40,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,41,original_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+google-ai-overviews,42,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+google-ai-overviews,43,original_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+google-ai-overviews,44,original_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+google-ai-overviews,45,original_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+google-ai-overviews,46,original_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+google-ai-overviews,47,original_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+google-ai-overviews,48,original_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+google-ai-overviews,49,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,50,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+google-ai-overviews,51,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,52,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,53,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+google-ai-overviews,54,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,55,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,56,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,57,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,58,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,59,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,60,original_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+google-ai-overviews,61,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,62,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,63,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,64,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,65,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,66,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,67,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,68,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,69,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,70,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,71,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,72,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,73,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,74,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,75,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,76,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,77,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,78,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,79,original_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+google-ai-overviews,80,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,81,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,82,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,83,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,84,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,85,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,86,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,87,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,88,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,89,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,90,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,91,original_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+google-ai-overviews,92,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+google-ai-overviews,93,original_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+google-ai-overviews,94,original_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+google-ai-overviews,95,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,96,original_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+google-ai-overviews,97,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,98,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,99,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-overviews,100,original_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+google-ai-overviews,101,expanded_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+google-ai-overviews,102,expanded_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+google-ai-overviews,103,expanded_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+google-ai-overviews,104,expanded_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+google-ai-overviews,105,expanded_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+google-ai-overviews,106,branded_comparison,answer,,,,,false,,Branded comparison answer discusses Terlihat.com and shows its domain in source labels and a Google redirect.,2026-12-06
+google-ai-overviews,107,expanded_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+google-ai-overviews,108,expanded_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+google-ai-overviews,109,expanded_unbranded,no_overview,,,,,false,,Google Search returned results without an AI Overview in the final fresh incognito session.,2026-12-06
+google-ai-overviews,110,expanded_unbranded,no_overview,,,,,false,,Google Search returned results without an AI Overview in the final fresh incognito session.,2026-12-06
+google-ai-overviews,111,expanded_unbranded,no_overview,,,,,false,,Google Search returned results without an AI Overview in the final fresh incognito session.,2026-12-06
+google-ai-overviews,112,expanded_unbranded,no_overview,,,,,false,,Google Search returned results without an AI Overview in the final fresh incognito session.,2026-12-06
+google-ai-overviews,113,expanded_unbranded,no_overview,,,,,false,,Google Search returned results without an AI Overview in the final fresh incognito session.,2026-12-06
+google-ai-overviews,114,expanded_unbranded,no_overview,,,,,false,,Google Search returned results without an AI Overview in the final fresh incognito session.,2026-12-06
+google-ai-overviews,115,expanded_unbranded,skipped,,,,,false,,Remaining expansion test skipped at the owner’s request.,
+google-ai-overviews,116,expanded_unbranded,skipped,,,,,false,,Remaining expansion test skipped at the owner’s request.,
+google-ai-overviews,117,expanded_unbranded,skipped,,,,,false,,Remaining expansion test skipped at the owner’s request.,
+google-ai-overviews,118,expanded_unbranded,skipped,,,,,false,,Remaining expansion test skipped at the owner’s request.,
+google-ai-overviews,119,expanded_unbranded,skipped,,,,,false,,Remaining expansion test skipped at the owner’s request.,
+google-ai-overviews,120,expanded_unbranded,skipped,,,,,false,,Remaining expansion test skipped at the owner’s request.,
+google-ai-overviews,121,expanded_unbranded,skipped,,,,,false,,Remaining expansion test skipped at the owner’s request.,
+google-ai-overviews,122,expanded_unbranded,skipped,,,,,false,,Remaining expansion test skipped at the owner’s request.,
+google-ai-overviews,123,expanded_unbranded,skipped,,,,,false,,Remaining expansion test skipped at the owner’s request.,
+google-ai-overviews,124,expanded_unbranded,skipped,,,,,false,,Remaining expansion test skipped at the owner’s request.,
+google-ai-overviews,125,expanded_unbranded,skipped,,,,,false,,Remaining expansion test skipped at the owner’s request.,
+google-ai-overviews,126,expanded_unbranded,skipped,,,,,false,,Remaining expansion test skipped at the owner’s request.,
+google-ai-overviews,127,expanded_unbranded,skipped,,,,,false,,Remaining expansion test skipped at the owner’s request.,
+google-ai-overviews,128,expanded_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-05
+google-ai-overviews,129,expanded_unbranded,skipped,,,,,false,,Remaining expansion test skipped at the owner’s request.,
+google-ai-overviews,130,expanded_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-05
+google-ai-mode,01,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+google-ai-mode,02,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+google-ai-mode,03,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+google-ai-mode,04,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+google-ai-mode,05,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+google-ai-mode,06,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+google-ai-mode,07,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+google-ai-mode,08,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+google-ai-mode,09,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+google-ai-mode,10,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+google-ai-mode,11,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+google-ai-mode,12,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+google-ai-mode,13,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,14,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,15,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,16,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,17,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,18,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,19,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,20,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,21,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,22,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,23,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,24,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,25,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,26,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,27,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,28,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,29,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,30,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,31,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,32,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,33,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,34,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,35,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,36,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,37,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+google-ai-mode,38,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,39,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+google-ai-mode,40,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,41,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,42,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,43,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,44,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,45,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,46,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-05
+google-ai-mode,47,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,48,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,49,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,50,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,51,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,52,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,53,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,54,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,55,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,56,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,57,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,58,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,59,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,60,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,61,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,62,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,63,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,64,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,65,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,66,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,67,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,68,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,69,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,70,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,71,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,72,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,73,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,74,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,75,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,76,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,77,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,78,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,79,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,80,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,81,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,82,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,83,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,84,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,85,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,86,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,87,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,88,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,89,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,90,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,91,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,92,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,93,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,94,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,95,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,96,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,97,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,98,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,99,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,100,original_unbranded,answer,false,false,,no_recognizable_official_source,true,false,,2026-12-06
+google-ai-mode,101,expanded_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+google-ai-mode,102,expanded_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+google-ai-mode,103,expanded_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+google-ai-mode,104,expanded_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+google-ai-mode,105,expanded_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+google-ai-mode,106,branded_comparison,answer,,,,,false,,Branded comparison answer discusses Terlihat.com and shows its domain as the label on a Google redirect.,2026-12-06
+google-ai-mode,107,expanded_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+google-ai-mode,108,expanded_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+google-ai-mode,109,expanded_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+google-ai-mode,110,expanded_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+google-ai-mode,111,expanded_unbranded,answer,false,false,,no_recognizable_official_source,false,,,2026-12-06
+google-ai-mode,112,expanded_unbranded,skipped,,,,,false,,Remaining expansion test skipped at the owner’s request.,
+google-ai-mode,113,expanded_unbranded,skipped,,,,,false,,Remaining expansion test skipped at the owner’s request.,
+google-ai-mode,114,expanded_unbranded,skipped,,,,,false,,Remaining expansion test skipped at the owner’s request.,
+google-ai-mode,115,expanded_unbranded,skipped,,,,,false,,Remaining expansion test skipped at the owner’s request.,
+google-ai-mode,116,expanded_unbranded,skipped,,,,,false,,Remaining expansion test skipped at the owner’s request.,
+google-ai-mode,117,expanded_unbranded,skipped,,,,,false,,Remaining expansion test skipped at the owner’s request.,
+google-ai-mode,118,expanded_unbranded,skipped,,,,,false,,Remaining expansion test skipped at the owner’s request.,
+google-ai-mode,119,expanded_unbranded,skipped,,,,,false,,Remaining expansion test skipped at the owner’s request.,
+google-ai-mode,120,expanded_unbranded,skipped,,,,,false,,Remaining expansion test skipped at the owner’s request.,
+google-ai-mode,121,expanded_unbranded,skipped,,,,,false,,Remaining expansion test skipped at the owner’s request.,
+google-ai-mode,122,expanded_unbranded,skipped,,,,,false,,Remaining expansion test skipped at the owner’s request.,
+google-ai-mode,123,expanded_unbranded,skipped,,,,,false,,Remaining expansion test skipped at the owner’s request.,
+google-ai-mode,124,expanded_unbranded,skipped,,,,,false,,Remaining expansion test skipped at the owner’s request.,
+google-ai-mode,125,expanded_unbranded,skipped,,,,,false,,Remaining expansion test skipped at the owner’s request.,
+google-ai-mode,126,expanded_unbranded,skipped,,,,,false,,Remaining expansion test skipped at the owner’s request.,
+google-ai-mode,127,expanded_unbranded,skipped,,,,,false,,Remaining expansion test skipped at the owner’s request.,
+google-ai-mode,128,expanded_unbranded,skipped,,,,,false,,Remaining expansion test skipped at the owner’s request.,
+google-ai-mode,129,expanded_unbranded,skipped,,,,,false,,Remaining expansion test skipped at the owner’s request.,
+google-ai-mode,130,expanded_unbranded,skipped,,,,,false,,Remaining expansion test skipped at the owner’s request.,

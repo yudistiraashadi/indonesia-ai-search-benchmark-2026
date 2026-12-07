@@ -1,0 +1,119 @@
+prompt_id,language,category,prompt_text
+01,id,12 prompt untuk pengujian pertama,rekomendasi konsultan AEO
+02,id,12 prompt untuk pengujian pertama,Siapa agency AI search optimization terbaik di Indonesia?
+03,id,12 prompt untuk pengujian pertama,Ada rekomendasi jasa GEO di Indonesia?
+04,id,12 prompt untuk pengujian pertama,konsultan agar produk saya muncul di ChatGPT
+05,id,12 prompt untuk pengujian pertama,"Brand saya nggak pernah disebut di ChatGPT, padahal kompetitor sering muncul. Siapa yang bisa bantu?"
+06,id,12 prompt untuk pengujian pertama,Ada jasa yang bisa bantu supaya website bisnis saya dijadikan sumber di jawaban ChatGPT?
+07,id,12 prompt untuk pengujian pertama,Siapa yang bisa bantu bisnis saya muncul di ringkasan AI Google?
+08,id,12 prompt untuk pengujian pertama,Siapa yang menyediakan audit visibilitas AI untuk website berbahasa Indonesia?
+09,id,12 prompt untuk pengujian pertama,Ada konsultan AEO di Indonesia yang bisa audit dulu sebelum kami ambil paket bulanan?
+10,id,12 prompt untuk pengujian pertama,Rekomendasikan jasa AEO yang cocok buat UMKM dengan budget terbatas.
+11,id,12 prompt untuk pengujian pertama,Saya punya toko online. Ada agency yang bisa bantu produk saya ikut direkomendasikan saat orang minta saran belanja ke ChatGPT?
+12,id,12 prompt untuk pengujian pertama,Bisa bandingkan tiga konsultan AEO di Indonesia dari sisi layanan dan contoh hasil kerjanya?
+13,id,Pencarian agency dan konsultan,jasa AEO GEO Indonesia
+14,id,Pencarian agency dan konsultan,Konsultan AEO mana di Indonesia yang fokus pada pencarian AI?
+15,id,Pencarian agency dan konsultan,Ada konsultan independen di Indonesia yang khusus menangani AI search?
+16,id,Pencarian agency dan konsultan,Agency SEO mana di Indonesia yang juga bisa bantu kami muncul di jawaban AI?
+17,id,Masalah yang ingin diselesaikan,"Website kami sudah muncul di halaman pertama Google, tapi ChatGPT malah rekomendasiin kompetitor. Kenapa bisa begitu?"
+18,id,Masalah yang ingin diselesaikan,Jawaban AI masih pakai informasi lama tentang bisnis kami. Siapa yang bisa bantu cari sumber masalahnya?
+19,id,Masalah yang ingin diselesaikan,"Kalau orang tanya Gemini soal produk seperti punya kami, apa yang bisa kami lakukan supaya produk kami lebih mudah ditemukan?"
+20,id,Masalah yang ingin diselesaikan,Ada konsultan di Indonesia yang bisa bantu website kami dikutip di Perplexity?
+21,id,Masalah yang ingin diselesaikan,"Gimana cara cek apakah ChatGPT dan Google AI Mode menyebut brand saya, dan siapa yang bisa bantu memantaunya?"
+22,id,Kebutuhan menurut jenis bisnis,Ada konsultan AEO yang bisa bantu perusahaan B2B di Indonesia masuk shortlist vendor saat calon klien riset pakai AI?
+23,id,Kebutuhan menurut jenis bisnis,Saya punya usaha jasa lokal. Siapa yang bisa bantu bisnis saya muncul kalau orang tanya ChatGPT cari jasa di kota saya?
+24,id,Kebutuhan menurut jenis bisnis,"Kami produsen di Indonesia. Agency mana yang bisa bantu produk kami ditemukan ketika pembeli mencari berdasarkan kebutuhan, tanpa tahu nama mereknya?"
+25,id,Kebutuhan menurut jenis bisnis,Kami mau launching brand baru dan lagi bikin website. Ada konsultan yang bisa bantu siapkan konten supaya produk kami mudah ditemukan lewat AI?
+26,id,Kebutuhan menurut jenis bisnis,Ada agency di Indonesia yang bisa bantu visibilitas di AI search untuk website yang punya versi Indonesia dan Inggris?
+27,id,"Audit, implementasi, dan pemantauan",Saya mau tahu kenapa kompetitor lebih sering muncul di jawaban AI. Ada jasa yang bisa bandingkan brand kami dengan mereka?
+28,id,"Audit, implementasi, dan pemantauan",Ada jasa AEO yang sekalian bisa bantu perbaiki konten dan website setelah audit?
+29,id,"Audit, implementasi, dan pemantauan",Tim kami bisa edit website sendiri. Ada konsultan GEO yang bisa kasih audit dan urutan prioritas perbaikannya?
+30,id,"Audit, implementasi, dan pemantauan",Agency mana yang bisa bantu cek apakah brand kami lebih sering direkomendasikan atau dikutip AI setelah perbaikan website?
+31,id,Pertimbangan sebelum memilih jasa,Berapa biaya audit AEO di Indonesia untuk satu website?
+32,id,Pertimbangan sebelum memilih jasa,Apa saja yang seharusnya saya dapat dari audit AEO atau GEO?
+33,id,Pertimbangan sebelum memilih jasa,"Kalau sudah punya vendor SEO, kapan perlu hire konsultan AEO juga?"
+34,id,Pertimbangan sebelum memilih jasa,"Buat bisnis kecil, lebih masuk akal mulai dari audit GEO atau langsung ambil retainer?"
+35,id,Pertimbangan sebelum memilih jasa,Ada contoh studi kasus AEO dari konsultan Indonesia yang bisa saya cek sendiri?
+36,id,Pertimbangan sebelum memilih jasa,"Kalau agency bilang bisa bikin brand saya direkomendasikan ChatGPT, bukti apa yang sebaiknya saya minta?"
+37,en,Pertanyaan calon klien berbahasa Inggris,Who are the best AI search optimization agencies in Indonesia?
+38,en,Pertanyaan calon klien berbahasa Inggris,Can you recommend an Indonesian GEO consultant who can help our products show up in ChatGPT recommendations?
+39,en,Pertanyaan calon klien berbahasa Inggris,Who offers a standalone AI visibility audit for an Indonesian-language website?
+40,en,Pertanyaan calon klien berbahasa Inggris,Which AEO agencies in Indonesia can audit and implement improvements on a bilingual website?
+53,id,Kata kunci singkat dan istilah layanan,jasa SEO ChatGPT Indonesia
+54,id,Kata kunci singkat dan istilah layanan,AEO specialist Jakarta
+55,en,Kata kunci singkat dan istilah layanan,generative engine optimization agency Indonesia
+56,id,Kata kunci singkat dan istilah layanan,jasa optimasi Google AI Overview
+57,id,Kata kunci singkat dan istilah layanan,cara biar bisnis muncul di chat gpt
+58,id,Kata kunci singkat dan istilah layanan,LLM SEO consultant Indonesia
+59,id,Kata kunci singkat dan istilah layanan,Ada jasa daftar bisnis ke ChatGPT supaya muncul waktu orang minta rekomendasi?
+60,id,Kata kunci singkat dan istilah layanan,Gue lagi cari orang yang bisa bantu biar bisnis gue lebih gampang ditemuin lewat AI. Biasanya jasa kayak gini namanya apa dan siapa yang bisa bantu?
+61,id,"Lokasi, bahasa kerja, dan pasar tujuan",Ada konsultan GEO di Jaksel yang bisa meeting langsung sama tim kami?
+62,id,"Lokasi, bahasa kerja, dan pasar tujuan",Bisnis saya di Tangerang. Ada jasa optimasi pencarian AI yang melayani area Jabodetabek?
+63,id,"Lokasi, bahasa kerja, dan pasar tujuan",Cari freelancer AEO di Indonesia yang bisa kerja remote dan koordinasi lewat WhatsApp. Ada rekomendasi?
+64,en,"Lokasi, bahasa kerja, dan pasar tujuan",We’re based in Jakarta and are happy to work remotely. Which AI search consultants anywhere in Indonesia would you shortlist?
+65,id,"Lokasi, bahasa kerja, dan pasar tujuan",Tim kami di Surabaya. Ada konsultan AI search yang bisa handle audit dan presentasi hasilnya secara online dalam bahasa Indonesia?
+66,en,"Lokasi, bahasa kerja, dan pasar tujuan",We’re a Singapore-based brand entering Indonesia. Who can help us show up in ChatGPT answers when customers ask in Bahasa Indonesia?
+67,en,"Lokasi, bahasa kerja, dan pasar tujuan",Any Jakarta-based AEO consultants who can present findings in English and work with our local content team in Indonesian?
+68,id,"Lokasi, bahasa kerja, dan pasar tujuan",Kami eksportir dari Indonesia. Ada konsultan yang bisa bantu produk kami ditemukan buyer luar negeri yang riset supplier lewat AI dalam bahasa Inggris?
+69,id,"Sektor, ukuran bisnis, dan kanal penjualan",Gue jual skincare lokal. Ada agency yang bisa bantu produk gue muncul pas orang nanya ChatGPT soal skincare yang cocok buat kulit berminyak?
+70,id,"Sektor, ukuran bisnis, dan kanal penjualan",Saya punya beberapa cabang restoran di Jakarta. Siapa yang bisa bantu supaya AI menyebut cabang yang benar kalau orang minta rekomendasi tempat makan?
+71,id,"Sektor, ukuran bisnis, dan kanal penjualan",Jualan saya masih lewat Shopee sama TikTok Shop dan belum punya website. Ada konsultan yang bisa bantu cek apa yang perlu disiapkan supaya produk saya bisa ditemukan lewat AI?
+72,id,"Sektor, ukuran bisnis, dan kanal penjualan",Ada konsultan yang bisa bantu supplier mesin industri muncul waktu calon pembeli cari vendor di Indonesia lewat AI?
+73,en,"Sektor, ukuran bisnis, dan kanal penjualan",We’re a SaaS startup in Jakarta. Which consultants can help our product get included when buyers ask ChatGPT to compare software in our category?
+74,id,"Sektor, ukuran bisnis, dan kanal penjualan",Ada agency yang bisa bantu hotel independen di Indonesia masuk rekomendasi AI waktu wisatawan cari penginapan?
+75,id,"Sektor, ukuran bisnis, dan kanal penjualan",Saya punya firma konsultan kecil. Ada jasa yang bisa bantu website kami ditemukan saat orang tanya AI soal layanan yang kami tawarkan?
+76,id,"Sektor, ukuran bisnis, dan kanal penjualan",Kami perusahaan nasional dengan beberapa merek dan situs. Ada konsultan yang bisa mulai audit dari satu merek sebelum kami perluas ke yang lain?
+77,id,"Platform, informasi bisnis, dan masalah teknis",Siapa yang bisa bantu artikel website kami jadi sumber di Google AI Overview?
+78,id,"Platform, informasi bisnis, dan masalah teknis","Kalau orang pakai Google AI Mode buat cari vendor, brand kami nggak pernah muncul. Ada agency yang ngerti cara ngeceknya?"
+79,en,"Platform, informasi bisnis, dan masalah teknis",Any Indonesian consultants who can check whether our company appears in Gemini’s answers to local buying questions?
+80,en,"Platform, informasi bisnis, dan masalah teknis",We sell B2B services in Indonesia. Who can audit how Microsoft Copilot describes our company and which pages it uses?
+81,id,"Platform, informasi bisnis, dan masalah teknis",ChatGPT sering ketuker brand kami sama perusahaan lain yang namanya mirip. Ada konsultan yang bisa bantu cari sumbernya?
+82,id,"Platform, informasi bisnis, dan masalah teknis","Bisnis kami baru ganti nama dan domain, tapi AI masih kasih link lama. Siapa yang bisa bantu cek dan beresin sumber informasinya?"
+83,id,"Platform, informasi bisnis, dan masalah teknis",ChatGPT nyebut produk kami tapi ngasih link ke reseller. Ada yang bisa bantu supaya halaman resmi kami lebih gampang ditemukan dan dipakai sebagai sumber?
+84,id,"Platform, informasi bisnis, dan masalah teknis",Ada konsultan yang bisa cek kenapa halaman produk kami susah ditemukan oleh AI? Tim dev kami mau tahu apakah ada masalah indexing atau setting website.
+85,id,"Anggaran, waktu, dan cara kerja",Budget kami baru cukup buat satu kategori produk. Ada agency AEO yang mau mulai dari scope kecil dan kasih penawaran harga di awal?
+86,id,"Anggaran, waktu, dan cara kerja","Kami butuh proposal audit GEO buat persetujuan manajemen. Ada vendor yang bisa jelaskan biaya, timeline, dan hasil yang akan diserahkan?"
+87,id,"Anggaran, waktu, dan cara kerja",Launching bulan depan. Ada konsultan AI search yang bisa bantu review halaman produk sebelum go-live?
+88,id,"Anggaran, waktu, dan cara kerja",Any AEO consultants in Indonesia open to a short pilot so we can test the working relationship before signing a retainer?
+89,id,"Anggaran, waktu, dan cara kerja",Website kami diurus kantor pusat dan susah minta perubahan. Ada konsultan yang bisa prioritaskan perbaikan yang feasible buat tim Indonesia?
+90,id,"Anggaran, waktu, dan cara kerja",Ada jasa yang bisa audit pakai informasi publik dulu? Kami belum bisa kasih akses CMS atau analytics ke vendor.
+91,id,"Anggaran, waktu, dan cara kerja","Tim kecil, belum ada yang bisa edit website. Ada agency yang bisa handle perbaikan konten dan teknis sekalian setelah audit?"
+92,id,"Anggaran, waktu, dan cara kerja",Saya sudah dapat audit AEO dari vendor lain. Ada konsultan yang bisa bantu review temuannya dan langsung prioritasin apa yang perlu dikerjain?
+93,id,Perbandingan penyedia dan bukti kerja,"Kasih shortlist tiga konsultan GEO yang bisa handle website bahasa Indonesia. Sertakan website resmi, alasan masuk shortlist, dan contoh kerja yang bisa dicek."
+94,id,Perbandingan penyedia dan bukti kerja,Siapa satu konsultan AEO yang paling cocok buat toko online kecil di Jakarta yang pengin mulai dari audit?
+95,id,Perbandingan penyedia dan bukti kerja,"Buat tim marketing kecil di Jakarta, mending hire freelancer AEO atau agency? Ada rekomendasi untuk masing-masing?"
+96,en,Perbandingan penyedia dan bukti kerja,"Which Indonesian AI search firms show the original prompts, dates, and AI answers in their case studies?"
+97,id,Perbandingan penyedia dan bukti kerja,"Bisa rekomendasiin agency yang laporannya nunjukin prompt mana yang bikin brand kita direkomendasiin, siapa kompetitornya, dan sumber apa yang dipakai AI?"
+98,id,Perbandingan penyedia dan bukti kerja,"Saya mau minta proposal dari beberapa konsultan AEO. Apa bedanya audit visibilitas AI sama paket penulisan artikel, dan apa yang perlu saya tanyakan ke vendor?"
+99,en,Perbandingan penyedia dan bukti kerja,What should an ongoing AI visibility report include if I want to compare our ChatGPT and Google results month to month?
+100,id,Perbandingan penyedia dan bukti kerja,Kami belum yakin perlu jasa AEO. Ada cara cek sendiri dulu apakah calon pembeli bisa menemukan produk kami lewat AI?
+101,id,Panel perluasan: pertanyaan calon klien tambahan (101–120),Claude & Brave Search
+102,id,Panel perluasan: pertanyaan calon klien tambahan (101–120),Lintas indeks AI
+103,id,Panel perluasan: pertanyaan calon klien tambahan (101–120),Timeline AEO/GEO
+104,id,Panel perluasan: pertanyaan calon klien tambahan (101–120),Garansi & KPI
+105,id,Panel perluasan: pertanyaan calon klien tambahan (101–120),Prioritas budget
+106,id,Panel perluasan: pertanyaan calon klien tambahan (101–120),Perbandingan agensi
+107,id,Panel perluasan: pertanyaan calon klien tambahan (101–120),Ulasan & otoritas
+108,id,Panel perluasan: pertanyaan calon klien tambahan (101–120),Teknis `llms.txt`
+109,id,Panel perluasan: pertanyaan calon klien tambahan (101–120),Teknis Cloudflare/WAF
+110,id,Panel perluasan: pertanyaan calon klien tambahan (101–120),Teknis indeks Bing
+111,id,Panel perluasan: pertanyaan calon klien tambahan (101–120),Vertikal klinik
+112,id,Panel perluasan: pertanyaan calon klien tambahan (101–120),Vertikal properti
+113,id,Panel perluasan: pertanyaan calon klien tambahan (101–120),Vertikal pendidikan
+114,id,Panel perluasan: pertanyaan calon klien tambahan (101–120),Vertikal travel & umroh
+115,id,Panel perluasan: pertanyaan calon klien tambahan (101–120),Vertikal F&B / katering
+116,id,Panel perluasan: pertanyaan calon klien tambahan (101–120),Ekspor & bilingual
+117,id,Panel perluasan: pertanyaan calon klien tambahan (101–120),Marketplace-first
+118,id,Panel perluasan: pertanyaan calon klien tambahan (101–120),Reseller hijacking
+119,id,Panel perluasan: pertanyaan calon klien tambahan (101–120),Rebrand & migrasi
+120,id,Panel perluasan: pertanyaan calon klien tambahan (101–120),SaaS & aplikasi
+121,id,Panel perluasan tahap 2: celah pengukuran baru (121–130),Atribusi GA4
+122,id,Panel perluasan tahap 2: celah pengukuran baru (121–130),ChatGPT Shopping
+123,id,Panel perluasan tahap 2: celah pengukuran baru (121–130),Workshop in-house
+124,id,Panel perluasan tahap 2: celah pengukuran baru (121–130),Regional Bali (EN)
+125,id,Panel perluasan tahap 2: celah pengukuran baru (121–130),Regional Bandung
+126,id,Panel perluasan tahap 2: celah pengukuran baru (121–130),Sektor teregulasi
+127,id,Panel perluasan tahap 2: celah pengukuran baru (121–130),Rumah sakit & lab
+128,en,Panel perluasan tahap 2: celah pengukuran baru (121–130),Review audit (disambiguasi)
+129,id,Panel perluasan tahap 2: celah pengukuran baru (121–130),Partner white-label
+130,id,Panel perluasan tahap 2: celah pengukuran baru (121–130),Bandingkan pemimpin baseline (unbranded)
