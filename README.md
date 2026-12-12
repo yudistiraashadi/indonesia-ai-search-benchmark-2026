@@ -37,3 +37,9 @@ Across **357 completed prompt-and-surface tests** (`351` readable answers + `6` 
 ## License
 
 Licensed under [CC-BY-4.0](LICENSE). Attribution: `Terlihat.com (https://terlihat.com)`.
+
+## Interactive Explorer & Agent Skill
+
+- **Interactive Explorer (Hugging Face Space):** https://huggingface.co/spaces/distra96/indonesia-ai-search-visibility-benchmark
+- **Open-Source AEO Agent Skill (`SKILL.md`):** https://github.com/yudistiraashadi/terlihat-aeo-skill
+- **Public Read-Only MCP Server:** https://terlihat.com/mcp
