@@ -2,8 +2,8 @@
   "profile": "tabular-data-package",
   "name": "indonesia-ai-search-benchmark-2026",
   "title": "Indonesia AI Search Visibility Benchmark Dataset (December 2026)",
-  "version": "2026.12.0",
-  "homepage": "https://terlihat.com/en/ai-info",
+  "version": "1.0.1",
+  "homepage": "https://terlihat.com/en/research/indonesia-ai-search-visibility-benchmark",
   "licenses": [
     {
       "name": "CC-BY-4.0",
@@ -23,13 +23,17 @@
       "name": "buyer-prompts-130",
       "path": "data/buyer-prompts-130.csv",
       "format": "csv",
-      "mediatype": "text/csv"
+      "mediatype": "text/csv",
+      "bytes": 20442,
+      "hash": "sha256:75b28fa3a2bb954488ce4963043c8944e0d59c66eee4b0b98fba7645112d7bed"
     },
     {
       "name": "december-2026-scorecard",
       "path": "data/december-2026-scorecard.csv",
       "format": "csv",
-      "mediatype": "text/csv"
+      "mediatype": "text/csv",
+      "bytes": 41767,
+      "hash": "sha256:a50efba584c1f968bba4139f14aee6c57f3431ce30fb981a680d1fdf115066cb"
     }
   ]
 }

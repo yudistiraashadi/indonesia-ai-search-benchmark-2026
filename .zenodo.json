@@ -1,7 +1,7 @@
 {
   "title": "Indonesia AI Search Visibility Benchmark Dataset (December 2026)",
   "upload_type": "dataset",
-  "description": "<p>Open-access bilingual (Indonesian &amp; English) benchmark dataset measuring how <strong>ChatGPT Search</strong>, <strong>Google AI Overviews</strong>, and <strong>Google AI Mode</strong> respond to <strong>130 real-world Indonesian &amp; English B2B/SME buyer queries</strong> about AI Search Optimization (AEO / GEO).</p><p>Published by <a href=\"https://terlihat.com\">Terlihat.com</a> (<a href=\"https://terlihat.com/en\">English</a> &middot; <a href=\"https://terlihat.com/en/free-tools\">Free AEO Toolkit</a> &middot; <a href=\"https://terlihat.com/mcp\">Public Read-Only MCP Server</a>). Across 357 completed prompt-and-surface tests (December 5&ndash;6, 2026, signed-out incognito sessions from <code>gl=ID</code>), the dataset documents cross-surface divergence between ChatGPT Search and Google AI Overviews/AI Mode, Indonesian AEO acronym disambiguation, and directory vs. owned-site citation patterns.</p><p><strong>Mirrors:</strong> <a href=\"https://www.kaggle.com/datasets/distra96/indonesia-ai-search-visibility-benchmark-2026\">Kaggle</a> &middot; <a href=\"https://huggingface.co/datasets/distra96/indonesia-ai-search-visibility-benchmark-2026\">Hugging Face Datasets</a></p>",
+  "description": "<p>Version 1.0.1 restores the missing questions 41–52 and the exact wording of questions 101–130. It also removes the free-text notes column. All 390 question–surface pairs and their reviewed results are unchanged. There were 357 attempts, including 351 readable answers and six absent AI Overviews. The other 33 pairs were skipped.</p><p>Terlihat.com measured bilingual Indonesian buyer questions across ChatGPT Search, Google AI Overviews and Google AI Mode on December 5–6, 2026. Question 106 is a branded control. The publisher is a measured provider. <a href=\"https://terlihat.com/en/research/indonesia-ai-search-visibility-benchmark\">Methods and results</a>.</p>",
   "creators": [
     {
       "name": "Ashadi, Yudistira",
@@ -30,13 +30,14 @@
     },
     {
       "identifier": "https://www.kaggle.com/datasets/distra96/indonesia-ai-search-visibility-benchmark-2026",
-      "relation": "isIdenticalTo",
+      "relation": "isVariantFormOf",
       "scheme": "url"
     },
     {
       "identifier": "https://huggingface.co/datasets/distra96/indonesia-ai-search-visibility-benchmark-2026",
-      "relation": "isIdenticalTo",
+      "relation": "isVariantFormOf",
       "scheme": "url"
     }
-  ]
+  ],
+  "version": "1.0.1"
 }

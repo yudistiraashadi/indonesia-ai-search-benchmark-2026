@@ -7,10 +7,10 @@ authors:
     given-names: Yudistira
     affiliation: Terlihat.com
     website: https://yudis.dev/about
-date-released: 2026-12-07
-version: "2026.12"
+date-released: 2026-12-15
+version: "1.0.1"
 license: CC-BY-4.0
-url: https://terlihat.com/en/ai-info
+url: https://terlihat.com/en/research/indonesia-ai-search-visibility-benchmark
 repository-code: https://github.com/yudistiraashadi/indonesia-ai-search-benchmark-2026
 keywords:
   - AEO
